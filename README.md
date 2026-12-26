@@ -154,11 +154,3 @@ docker compose up -d --build
 
 ---
 
-## 9. Documentation & Review-2 Deliverables
-
-- **System Architecture:** [docs/architecture.md](docs/architecture.md)
-- **MongoDB Database Design:** [docs/database-design.md](docs/database-design.md)
-- **AWS Deployment Guide:** [docs/aws-deployment.md](docs/aws-deployment.md)
-- **Review-2 Demo & Viva Guide:** [docs/review2-demo-guide.md](docs/review2-demo-guide.md)
-- **Academic Project Description (Markdown & PDF):** [docs/project-description.md](docs/project-description.md) | [docs/project-description.pdf](docs/project-description.pdf)
-- **Live Screenshots:** `screenshots/`
