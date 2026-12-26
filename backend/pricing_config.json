@@ -1,0 +1,65 @@
+{
+  "currency": "USD",
+  "unit": "per_1m_tokens",
+  "disclaimer": "Costs calculated by CloudLLM Monitor are configurable estimates for observability and optimization, not official provider billing statements.",
+  "providers": {
+    "ollama": {
+      "is_local": true,
+      "billing_note": "Local inference incurs $0.00 API fees; local compute, RAM/GPU, and electricity costs still apply.",
+      "models": {
+        "llama3.2:latest": {
+          "input_price_per_1m": 0.0,
+          "output_price_per_1m": 0.0
+        },
+        "default": {
+          "input_price_per_1m": 0.0,
+          "output_price_per_1m": 0.0
+        }
+      }
+    },
+    "gemini": {
+      "is_local": false,
+      "billing_note": "Estimated from configurable USD per 1M token rates; compare against Google Cloud Billing for actual charges.",
+      "models": {
+        "gemini-2.5-flash": {
+          "input_price_per_1m": 0.30,
+          "output_price_per_1m": 2.50
+        },
+        "gemini-2.5-pro": {
+          "input_price_per_1m": 1.25,
+          "output_price_per_1m": 10.00
+        },
+        "gemini-2.0-flash": {
+          "input_price_per_1m": 0.10,
+          "output_price_per_1m": 0.40
+        },
+        "default": {
+          "input_price_per_1m": 0.30,
+          "output_price_per_1m": 2.50
+        }
+      }
+    },
+    "openai": {
+      "is_local": false,
+      "billing_note": "Estimated from configurable USD per 1M token rates; compare against OpenAI Usage Dashboard for actual charges.",
+      "models": {
+        "gpt-4o-mini": {
+          "input_price_per_1m": 0.15,
+          "output_price_per_1m": 0.60
+        },
+        "gpt-4o": {
+          "input_price_per_1m": 2.50,
+          "output_price_per_1m": 10.00
+        },
+        "gpt-4.1-mini": {
+          "input_price_per_1m": 0.40,
+          "output_price_per_1m": 1.60
+        },
+        "default": {
+          "input_price_per_1m": 0.15,
+          "output_price_per_1m": 0.60
+        }
+      }
+    }
+  }
+}
